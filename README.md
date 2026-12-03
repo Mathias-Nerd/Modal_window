@@ -1,21 +1,91 @@
-# Modal_window — Reusable UI Modal Component
+Modal_window — Reusable UI Modal Component
 
-An accessible, reusable modal window UI component built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)**[span_1](start_span)[span_1](end_span). It demonstrates clean DOM selection, `classList` state toggling, shared open/close handler functions, and multiple dismissal paths (close button, backdrop overlay click, and keyboard `Escape`).
+An accessible and reusable modal window component built with HTML5, CSS3, and Vanilla JavaScript (ES6+).
 
-## Key Features & Behaviour
-- **Multiple Trigger Support:** Opens the modal dialog from any of the trigger buttons on the page using a shared opening routine.
-- **Centralised State Toggling:** Uses a visibility utility class (such as `.hidden`) on both the modal container and backdrop overlay to show and hide the dialog predictably.
-- **Multiple Ways to Dismiss:** Supports closing via the dedicated close (`×`) button, clicking the semi-transparent backdrop overlay, or pressing the `Escape` key when the modal is open.
-- **Consistent Formatting:** Configured with `.prettierrc` to keep markup, styles, and JavaScript neatly formatted across the project[span_2](start_span)[span_2](end_span).
+This project demonstrates DOM manipulation, event handling, CSS class toggling, reusable functions, and multiple ways of interacting with and dismissing a modal window.
 
-## Project Architecture
-- `index.html`: Defines the trigger buttons, modal dialog markup (close button, heading, and body content), backdrop overlay container, and script/stylesheet links[span_3](start_span)[span_3](end_span).
-- `style.css`: Controls layout centering, modal surface styling, backdrop overlay appearance, and visibility toggling rules[span_4](start_span)[span_4](end_span).
-- `script.js`: Queries DOM elements (`btnsOpenModal`, `btnCloseModal`, `modal`, `overlay`), defines reusable `openModal` and `closeModal` functions, and registers click and `keydown` (`Escape`) event listeners.
-- `.prettierrc`: Stores Prettier code-formatting rules for consistent style across project files[span_5](start_span)[span_5](end_span).
+---
 
-## Accessibility Considerations
-- **Keyboard Dismissal (`Escape` Key):** Listens for `keydown` events and closes the modal when `Escape` is pressed while the modal is visible, helping keyboard-only users exit dialogs quickly without hunting for the close icon.
-- **Native Interactive Controls:** Uses semantic `<button>` elements for opening and closing actions rather than clickable `<div>` elements so controls are focusable via `Tab` and triggerable with `Enter` or `Space`.
-- **Clear Visual Separation:** Pairs a dimmed/blurred backdrop overlay with a distinct modal card so active dialog content stands out clearly from background content.
-- **Readable Typography & Contrast:** Uses clear text hierarchy and spacing inside the modal so headings and body copy remain legible.
+🚀 Key Features & Behaviour
+
+- Multiple Trigger Support: Opens the modal window using multiple trigger buttons through a shared opening function.
+- Centralised State Management: Uses a ".hidden" CSS class to control the visibility of the modal window and backdrop overlay.
+- Multiple Dismissal Methods: Allows users to close the modal using:
+  - The close ("×") button.
+  - Clicking the backdrop overlay.
+  - Pressing the "Escape" key.
+- Reusable Functions: Implements shared "openModal()" and "closeModal()" functions to avoid unnecessary code repetition.
+- Consistent Code Formatting: Uses Prettier configuration to maintain clean and consistent formatting across project files.
+
+---
+
+📁 Project Architecture
+
+The project is organised into the following files:
+
+File| Description
+"index.html"| Contains the HTML structure, trigger buttons, modal dialog, close button, and backdrop overlay.
+"style.css"| Handles page layout, modal styling, backdrop appearance, and visibility rules.
+"script.js"| Handles DOM selection, modal functionality, and event listeners.
+".prettierrc"| Contains Prettier configuration for consistent code formatting.
+
+---
+
+♿ Accessibility Considerations
+
+- Keyboard Dismissal: Supports the "Escape" key to allow users to close the modal without using a mouse.
+- Semantic HTML: Uses native HTML "<button>" elements for interactive controls, making them keyboard accessible.
+- Visual Separation: Uses a semi-transparent backdrop overlay to distinguish the active modal from the background content.
+- Readable Typography: Maintains a clear text hierarchy and appropriate spacing to improve readability.
+
+---
+
+🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- Vanilla JavaScript (ES6+)
+- Prettier
+
+---
+
+⚙️ Getting Started
+
+To run this project locally:
+
+1. Clone the repository
+
+git clone https://github.com/Mathias-Nerd/Modal_window.git
+
+2. Navigate into the project directory
+
+cd Modal_window
+
+3. Open the project
+
+Open "index.html" in your preferred web browser.
+
+---
+
+📚 What I Learned
+
+Through this project, I practised:
+
+- Selecting and manipulating DOM elements.
+- Working with JavaScript event listeners.
+- Using CSS classes to manage element visibility.
+- Writing reusable functions.
+- Handling keyboard events.
+- Managing multiple event triggers with a centralised approach.
+
+---
+
+👨‍💻 Author
+
+Mathias Aminu
+
+- GitHub: "Mathias-Nerd" (https://github.com/Mathias-Nerd)
+
+---
+
+Built with HTML, CSS, and JavaScript.
